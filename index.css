@@ -1,0 +1,34 @@
+@import "@fontsource/saira-stencil-one/latin-400.css";
+@import "@fontsource-variable/overpass";
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Overpass Variable", "Overpass", system-ui, sans-serif;
+  --font-stencil: "Saira Stencil One", "Overpass Variable", sans-serif;
+  --color-ink: #07090b;
+  --color-bone: #ece6d8;
+  --color-hazard: #ff8a1f;
+  --color-danger: #ff4a30;
+  --color-go: #6fe79a;
+  --color-volt: #7cc0ff;
+}
+
+html,
+body {
+  background: #07090b;
+  overscroll-behavior: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
